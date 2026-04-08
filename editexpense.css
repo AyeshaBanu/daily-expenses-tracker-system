@@ -1,0 +1,107 @@
+/* css on edit expense */
+
+/* Heading */
+h2{
+    /* margin-left: 150px; */
+    font-family: Cambria;
+    font-weight: lighter;
+    font-size: 30px;
+    color: #1e293b;
+}
+
+/* Body */
+body{
+    background: #f0f2f5;
+}
+
+/* MAIN BOX */
+.container{
+    margin-left: 410px;
+    margin-top: 20px;
+    width: 500px;
+    padding: 30px 35px;
+    background: #f8fafc;
+    border-radius: 18px;
+    border-left: 2px solid #2563eb; 
+    border-right: 2px solid #2563eb; 
+    border-top: 2px solid #2563eb; 
+    border-bottom: 2px solid #2563eb; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+/* Labels */
+label{
+    font-size: 20px;
+    font-family: Cambria;
+    font-weight: lighter;
+    color:  #475569;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    height: 45px;
+    padding: 8px 12px;
+    font-family: Cambria;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #1e293b;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+select{
+    width: 100%;
+    height: 45px;
+    padding: 8px 12px;
+    font-family: Cambria;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    background: #ffffff;
+    color: #1e293b;
+    transition: 0.2s;
+    box-sizing: border-box;
+}
+select:hover{
+    width:100%;
+    outline: none;
+    border: 2px solid  rgb(7, 7, 7);
+    box-shadow: 0px 2px 4px  rgb(28, 77, 237);
+
+}
+
+/* Hover effect */
+input:hover{
+    width:100%;
+    outline: none;
+    border: 2px solid  rgb(7, 7, 7);
+    box-shadow: 0px 2px 4px  rgb(28, 77, 237);
+
+}
+
+/* Remove default select style */
+select{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* Button */
+button{
+    margin-top:-10px;
+    margin-left: 150px;
+    cursor: pointer;
+    width: 180px;
+    height: 45px;
+    background: #2563eb;
+    border-radius: 10px;
+    /* border: 1px solid #090909; */
+    transition: 0.4s;
+}
+
+/* Button hover */
+button:hover{
+    background: #1d4ed8;
+    transform: scale(1.03);
+}

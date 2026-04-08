@@ -1,0 +1,402 @@
+/* ================= BODY ================= */
+body{
+    margin:0;
+    font-family: Arial;
+    background: #f0f2f5;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar{
+    width:200px;
+    height:100vh;
+    background: #1e293b;
+    position:fixed;
+    top:0;
+    left:-230px;
+    transition:0.3s;
+    padding:13px;
+    z-index:1000;
+    overflow-y:auto;
+}
+
+.sidebar.active{
+    left:0;
+}
+
+.sidebar h2{
+    font-family: Cambria;
+    font-size:25px;
+    color:#94a3b8;
+    margin-top:10px;
+}
+
+.sidebar a{
+    font-family: Georgia;
+    display:block;
+    color:#cbd5e1;
+    margin:6px 0;
+    text-decoration:none;
+    padding:6px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.sidebar a i{
+    margin-right:10px;
+}
+
+.sidebar a:hover{
+    background: #334155;
+    color:#ffffff;
+    transform:translateX(5px);
+}
+
+/* ================= MAIN ================= */
+.main{
+    margin-left:30px;
+    padding:30px;
+    transition:0.3s;
+}
+
+.sidebar.active ~ .main{
+    margin-left:230px;
+}
+
+/* ================= TOPBAR ================= */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.topbar h1{
+    margin:0;
+    font-size:28px;
+    color:#1e293b;
+}
+
+.dark-btn{
+    margin-left:auto;
+}
+
+/* ================= BUTTON ================= */
+.menu-btn{
+    position:relative;
+    left:-30px;
+    background:#1e293b;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* ================= HEADINGS ================= */
+h1,h2,h3{
+    font-size:20px;
+    font-family: Cambria;
+    color:#1e293b;
+}
+
+.small{
+    font-size: 10px;
+}
+
+/* ================= CARDS ================= */
+.cards-container{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:25px;
+    align-items: stretch;
+}
+
+.card h3 i{
+    margin-right:8px;
+    color:#64748b;
+}
+
+.card{
+    height:170px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    background:#ffffff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.07);
+    padding:20px;
+    border-radius:18px;
+    transition:0.3s;
+    color:#1e293b;
+}
+
+.card p{
+    color:#1e293b;
+    font-size:22px;
+    font-weight:700;
+    margin:4px 0;
+}
+
+.card small{
+    color:#64748b;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* CARD ACCENT BORDERS - professional blue/green palette */
+.card:nth-child(1){ border-left:3px solid #2563eb; }
+.card:nth-child(2){ border-left:3px solid #10b981; }
+.card:nth-child(3){ border-left:3px solid #f59e0b; }
+.card:nth-child(4){ border-left:3px solid #ef4444; }
+.card:nth-child(5){ border-left:3px solid #6366f1; }
+.card:nth-child(6){ border-left:3px solid #14b8a6; }
+.card:nth-child(7){ border-left:3px solid #8b5cf6; }
+
+/* ================= ALERT ================= */
+.alert-box{
+    background:#ffffff;
+    border-left: 2px solid #ef4444 !important;
+    border-right: 2px solid #ef4444;
+    width:96%;
+    height:90%;
+    margin-top:30px;
+    margin-left:2px;
+    grid-column: span 4;
+    color:#1e293b;
+}
+
+/* ================= PROGRESS ================= */
+.progress-bar{
+    height:5px;
+    background:#e2e8f0;
+    border-radius:10px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progress{
+    height:80%;
+    border-radius:10px;
+    transition:0.5s;
+}
+
+/* ================= LAYOUT ================= */
+.dashboard-bottom{
+    display:grid;
+    grid-template-columns: 2fr 2fr;
+    gap:25px;
+    margin-top:30px;
+    align-items:center;
+}
+
+/* ================= RECENT ================= */
+.recent-expenses{
+    background:#ffffff;
+    box-shadow:0 2px 8px rgba(0,0,0,0.07);
+    border-left:3px solid #2563eb;
+    border-right:3px solid #2563eb;
+    width:105%;
+    height:90%;
+    position:relative;
+    top:2px;
+    left:6px;
+    font-family: Cambria;
+    font-size: 18px;
+    margin:0px;
+    padding:20px;
+    border-radius:18px;
+    transition:0.3s;
+    color:#1e293b;
+}
+
+.recent-expenses:hover{
+    transform:translateY(-8px)scale(1.02);
+}
+
+/* ================= TABLE ================= */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th, table td{
+    padding:12px;
+    text-align:left;
+    color:#1e293b;
+}
+
+table th{
+    background:#f1f5f9;
+    color:#475569;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+}
+
+table tr:hover{
+    background:#f8fafc;
+}
+
+/* ================= CHART ================= */
+.chart-box1{
+    position: relative;
+    top:2px;
+    left:90px;
+    width:75%;
+    height:90%;
+    background:#ffffff;
+    border-left:2px solid #6366f1;
+    border-right:2px solid #6366f1;
+    box-shadow:0 2px 8px rgba(0,0,0,0.07);
+    padding:20px;
+    border-radius: 18px;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    transition:0.3s;
+}
+
+.chart-box1 canvas{
+    width:410px !important;
+    height:290px!important;
+    max-width:250;
+}
+
+.chart-box1:hover{
+    transform:translateY(-8px)scale(1.02);
+}
+
+.chart-box2 canvas{
+    width: 700px!important;
+    height:230px !important;
+}
+
+.chart-box2{
+    position: relative;
+    top:30px;
+    left:40px;
+    width:90%;
+    height:340px;
+    padding:20px;
+    border-radius:18px;
+    background:#ffffff;
+    border-left:3px solid #2563eb;
+    border-right:3px solid #2563eb;
+    box-shadow:0 2px 8px rgba(0,0,0,0.07);
+    transition:0.3s;
+}
+
+.chart-box2:hover{
+    transform:translateY(-8px)scale(1.02);
+}
+
+/* ================= BUTTONS ================= */
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.09);
+}
+
+/* ================= DARK MODE ================= */
+.dark-mode{
+    background: #0f172a;
+    color:white;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3{
+    color:#f1f5f9;
+}
+
+.dark-mode .topbar h1{
+    color:#f1f5f9;
+}
+
+.dark-mode .card,
+.dark-mode .chart-box1,
+.dark-mode .chart-box2,
+.dark-mode .recent-expenses,
+.dark-mode .alert-box{
+    background: #1e293b;
+    color:white;
+}
+
+.dark-mode .card p,
+.dark-mode .card small,
+.dark-mode table th,
+.dark-mode table td{
+    color:#e2e8f0;
+}
+
+.dark-mode .sidebar{
+    background: #0f172a;
+}
+
+.dark-mode table th{
+    background:#334155;
+    color:#94a3b8;
+}
+
+.dark-mode table tr:hover{
+    background:#273244;
+}
+
+.dark-mode button{
+    background:#2563eb;
+}
+
+.dark-mode button:hover{
+    background:#1d4ed8;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:1024px){
+    .cards-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .dashboard-bottom{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+    .cards-container{
+        grid-template-columns:1fr;
+    }
+}
+
+/* ================= PROFILE ================= */
+.profile{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #334155;
+}
+
+.profile img{
+    margin-bottom: 10px;
+}
+
+.profile h3{
+    color: #f1f5f9;
+    font-size: 15px;
+    margin: 0;
+    text-align: center;
+    font-family: Cambria;
+}

@@ -1,0 +1,53 @@
+/* css on monthwise expense report */
+
+body{
+    font-family: Arial;
+    background: #f0f2f5;
+    margin-top: 5px;
+    padding: 20px;
+}
+
+/* Heading */
+h2{
+    font-size: 200%;
+    font-family: Cambria;
+    font-weight: lighter;
+    color: #1e293b;
+    margin-bottom: 20px;
+    /* margin-left:50px; */
+}
+
+
+/* Table */
+table{
+    width:65%;
+    margin:auto;
+    border-collapse: collapse;
+    background: #f8fafc;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-left: 2px solid #6366f1;
+    border-right: 2px solid #6366f1;
+    border-top: 2px solid #6366f1;
+    border-bottom: 2px solid #6366f1;
+
+}
+
+/* Table header */
+th{
+    font-size: x-large;
+    font-family: Cambria;
+    font-weight: lighter;
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* Table cells */
+th, td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+/* ================= ROW HOVER ================= */
+tr:hover{
+    background: #f1f5f9;
+}

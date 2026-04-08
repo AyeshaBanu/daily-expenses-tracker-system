@@ -1,0 +1,132 @@
+/* BODY */
+body{
+    margin:0;
+    padding:0;
+    background: #f0f2f5; 
+    font-family: Arial;
+    /* position: fixed; */
+}
+
+/* MAIN BOX */
+.container{
+    width:420px;
+    margin:10px auto;
+    margin-left:230px;
+    padding:30px 35px;
+    background:#f8fafc;
+    border-left: 2px solid #2563eb;
+    border-right: 2px solid #2563eb;
+    border-top: 2px solid #2563eb;
+    border-bottom: 2px solid #2563eb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 18px;
+}
+
+
+/* HEADING */
+h2{
+    /* text-align:center; */
+    font-size:25px;
+    margin-bottom: 25px;
+    font-weight:600;
+}
+
+/* LABEL */
+label{
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:5px;
+    display:block;
+}
+select{
+    padding-top:0; 
+    padding-bottom:0;
+    line-height: 45px; 
+    /* margin-left: 100px; */
+    width: 100%;
+    height: 50px;
+    margin-bottom:15px;
+    border-radius: 8px; 
+    border:1px solid #ccc;
+    background:#f9f9f9;
+    padding-left:10px; 
+    transition: 0.2s;
+}
+
+
+
+/* INPUT + SELECT */
+input{
+    width:95%;
+    height:45px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    background:#f9f9f9;
+    padding:0 10px;
+    transition:0.3s;
+}
+/* select:focus{
+
+    outline:none;
+    border:1px solid #0095f6;
+    box-shadow:0 0 8px rgba(0,149,246,0.4);
+    background:white;
+} */
+
+
+/* FOCUS */
+/* input:focus{
+    outline:none;
+    border:1px solid #0095f6;
+    box-shadow:0 0 8px rgba(0,149,246,0.4);
+    background:white;
+} */
+
+/* HOVER (remove width change for stability) */
+
+input:hover{
+    width: 95%;
+    outline: none;
+    border: 2px solid  rgb(7, 7, 7);
+    box-shadow: 0px 2px 4px  rgb(28, 77, 237);
+
+}
+select:hover{
+    width: 100%;
+    outline: none;
+    border: 2px solid  rgb(7, 7, 7);
+    box-shadow: 0px 2px 4px  rgb(28, 77, 237);
+
+}
+
+
+
+
+/* OTHER CATEGORY INPUT */
+#otherCategory{
+    margin-top:-5px;
+}
+
+/* BUTTON */
+button{
+    display:inline;
+    margin:10px;
+    cursor: pointer;
+    width: 98%;
+    height: 45px;
+    border-radius:8px;
+    border: 2px solid #090909;
+    transition:0.2s
+}
+
+/* BUTTON HOVER */
+button:hover{
+    background: #0095f6;
+    transform:translateY(-2px);
+}
+
+/* BUTTON CLICK */
+button:active{
+    transform:scale(0.97);
+}

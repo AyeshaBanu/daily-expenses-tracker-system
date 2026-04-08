@@ -1,0 +1,138 @@
+
+
+/* HEADING */
+h1{
+    margin-left:40px;
+    margin-top:16px;
+    font-weight: lighter;
+    font-family:Cambria;
+    font-size: 40px ;
+    color: #1e293b;
+    text-align:left;
+}
+ 
+/* MAIN LAYOUT */
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    gap: 80px;
+}
+ 
+/* LEFT SIDE IMAGE - UNTOUCHED */
+.image-box{
+    margin-top:-60px;
+    margin-left:-10px;
+    width:auto;
+    display: block;
+    justify-content: center;
+    align-items:left;
+}
+ 
+.image-box img{
+    width: 1000px;
+    max-width: 100%;
+    height: auto;
+}
+ 
+/* RIGHT SIDE BOX */
+.container{
+    margin-right: 100px;
+    margin-top:-100px;
+    width: 400px;
+    padding: 20px;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    animation: shadowChange 2s infinite alternate;
+}
+ 
+.container h2{
+    color: #1e293b;
+    font-family: Cambria;
+}
+ 
+/* ANIMATION */
+@keyframes shadowChange {
+    from {
+        box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+    }
+    to {
+        box-shadow: 0 4px 24px rgba(37,99,235,0.18);
+    }
+}
+ 
+/* INPUTS */
+input{
+    width: 70%;
+    height: 35px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #1e293b;
+    transition: 0.2s;
+    padding-left: 10px;
+}
+ 
+input:hover{
+    width: 80%;
+    outline: none;
+    border: 2px solid #2563eb;
+    box-shadow: 0px 2px 8px rgba(37,99,235,0.15);
+    background: #ffffff;
+}
+ 
+input:focus{
+    outline: none;
+    border: 2px solid #2563eb;
+    background: #ffffff;
+}
+ 
+/* BUTTON */
+button{
+    display: block;
+    margin: 15px auto;
+    cursor: pointer;
+    width: 40%;
+    height: 35px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    font-weight: 500;
+    transition: 0.2s;
+}
+ 
+button:hover{
+    transform: scale(1.09);
+    background: #1d4ed8;
+    color: white;
+}
+ 
+button:active{
+    transform: scale(1.05);
+}
+ 
+/* EXTRA TEXT */
+.extra-text{
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #64748b;
+}
+ 
+/* LINKS */
+.extra-text a{
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: 0.3s;
+}
+ 
+.extra-text a:hover{
+    text-decoration: underline;
+    color: #1d4ed8;
+}

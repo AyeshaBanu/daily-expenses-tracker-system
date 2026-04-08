@@ -1,0 +1,79 @@
+
+
+body{
+    font-family:Cambria;
+    background: #f0f2f5;
+    margin-top: 5px;
+    padding: 20px;
+}
+
+/* Heading */
+h2{
+   
+    font-size:30px;
+    /* font-family: Cambria; */
+    font-weight:lighter;
+    /* color:#1e293b; */
+    margin-bottom: 20px;
+    /* margin-left:400px; */
+}
+
+
+/* Table */
+table{
+    width:90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: #f8fafc;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-left: 2px solid #2563eb;
+    border-right: 2px solid #2563eb;
+    border-top: 2px solid #2563eb;
+}
+
+/* Table header */
+th{
+    font-size:large;
+    font-family:Cambria;
+    font-weight: bolder;
+    background: #e2e8f0;
+    color: #475569;
+}
+
+/* Table cells */
+th, td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+    color: #1e293b;
+}
+
+/* Buttons */
+a{
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+/* Edit button */
+a[href*="edit"]{
+    background: #10b981; 
+    color: white;
+}
+
+/* Delete button */
+a[href*="delete"]{
+    background: #ef4444; 
+    color: white;
+}
+
+a[href*="delete"]:hover{
+    background: #dc2626;
+}
+
+a[href*="edit"]:hover{
+    background: #059669;
+}
+
+
+
